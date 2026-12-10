@@ -9,6 +9,8 @@ func _ready():
 	fps = $VBoxContainer/Credits
 	if Engine.target_fps == 15:
 		fps.set_text(tr("SETTING_LFPST"))
+	elif Engine.target_fps == 1:
+		fps.set_text(tr("SETTING_LFPSNG"))
 	else:
 		fps.set_text(tr("SETTING_LFPSF"))
 	#Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
@@ -102,9 +104,13 @@ func _on_bullethell_pressed() -> void:
 
 func _on_Credits_pressed():
 	if Engine.target_fps == 15:
+		Engine.target_fps = 1
+		fps.set_text(tr("SETTING_LFPSNG"))
+		
+	elif Engine.target_fps == 1:
 		Engine.target_fps = 0
 		fps.set_text(tr("SETTING_LFPSF"))
-		
+	
 	else:
 		Engine.target_fps = 15
 		fps.set_text(tr("SETTING_LFPST"))

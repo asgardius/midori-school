@@ -43,6 +43,7 @@ SETTING_FULLSCREEN;Fullscreen;Pantalla Completa;全画面表示
 SETTING_WINDOWED;Window;Ventana;ウィンドウ
 SETTING_LFPSF;Framerate limit: Standard;Límite de Fotogramas: estandar;フレームレート制限: 標準
 SETTING_LFPST;Framerate limit: 15;Límite de Fotogramas: 15;フレームレート制限: 15
+SETTING_LFPSNG;Framerate limit: Next-Gen;Límite de Fotogramas: Next-Gen;フレームレート制限: Next-Gen
 SETTING_ULTRAWIDEF;Ultrawide Off;Ultrawide Desactivado;ウルトラワイド無効
 SETTING_ULTRAWIDET;Ultrawide On;Ultrawide Activado;ウルトラワイド対応
 BUTTON_GAMEPADTEST;Gamepad Test;Prueba de mando;ゲームパッドテスト

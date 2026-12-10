@@ -49,65 +49,65 @@ margin_bottom = 628.0
 
 [node name="L20" type="Button" parent="VBoxContainer"]
 margin_right = 1046.0
-margin_bottom = 54.0
+margin_bottom = 58.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 1 )
 disabled = true
 text = "CERES_L20_DESC"
 
 [node name="Lilytest" type="Button" parent="VBoxContainer"]
-margin_top = 58.0
+margin_top = 62.0
 margin_right = 1046.0
-margin_bottom = 112.0
+margin_bottom = 120.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 disabled = true
 text = "MENU_MAP"
 
 [node name="Dialogtest" type="Button" parent="VBoxContainer"]
-margin_top = 116.0
+margin_top = 124.0
 margin_right = 1046.0
-margin_bottom = 170.0
+margin_bottom = 182.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 text = "BUTTON_DEBUG"
 
 [node name="Bullethell" type="Button" parent="VBoxContainer"]
-margin_top = 174.0
+margin_top = 186.0
 margin_right = 1046.0
-margin_bottom = 228.0
+margin_bottom = 244.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 text = "BUTTON_PERSISTENCE"
 
 [node name="Credits" type="Button" parent="VBoxContainer"]
-margin_top = 232.0
+margin_top = 248.0
 margin_right = 1046.0
-margin_bottom = 286.0
+margin_bottom = 306.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 text = "BUTTON_PLACEHOLDER"
 
 [node name="WIP" type="Button" parent="VBoxContainer"]
-margin_top = 290.0
+margin_top = 310.0
 margin_right = 1046.0
-margin_bottom = 344.0
+margin_bottom = 368.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 text = "BUTTON_REMAP"
 
 [node name="Ultrawide" type="Button" parent="VBoxContainer"]
-margin_top = 348.0
+margin_top = 372.0
 margin_right = 1046.0
-margin_bottom = 402.0
+margin_bottom = 430.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 2 )
 text = "BUTTON_REMAP"
 
 [node name="Back" type="Button" parent="VBoxContainer"]
-margin_top = 406.0
+margin_top = 434.0
 margin_right = 1046.0
-margin_bottom = 460.0
+margin_bottom = 492.0
 custom_fonts/font = ExtResource( 5 )
 custom_styles/focus = SubResource( 3 )
 text = "BUTTON_RETURN"
